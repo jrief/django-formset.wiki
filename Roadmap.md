@@ -4,4 +4,5 @@
 * Replace HTML tag `<django-error-messages>` against `<meta name="itemscope" …>`.
 
 ### Version 1.1
+* Widget for datetime-local shall use browser's `getTimezoneOffset()`.
 * Date-Range, and Date-Time-Range Pickers.
