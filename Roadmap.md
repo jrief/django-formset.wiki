@@ -6,3 +6,4 @@
 ### Version 1.1
 * Widget for datetime-local shall use browser's `getTimezoneOffset()`.
 * Date-Range, and Date-Time-Range Pickers.
+* Add guard to prevent submitting a form, before file uploads have finished.
