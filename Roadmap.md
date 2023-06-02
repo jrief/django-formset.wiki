@@ -11,3 +11,4 @@
 * Date-Range, and Date-Time-Range Pickers.
 * Add guard to prevent submitting a form, before file uploads have finished.
 * `dfs-populate-from` shall work for checkboxes. Can be useful to add a global checkbox.
+* Add PhoneNumberWidget using Google's phone-numbers library.
